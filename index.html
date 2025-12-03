@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<style>
+    h2{
+        background-color: brown;
+        color: white;
+        width: 50px;
+        height: 30px;
+    }
+</style>
+<body>
+    <h1>Grade Calculator</h1>
+
+    <input type="number" placeholder="Enter number" id="percentage">
+    <button onclick="calculate_grade()">submit</button>
+ 
+    <h2 id="result"></h2>
+
+    <script>
+        function calculate_grade() {
+            let percentage = document.getElementById("percentage").value
+
+            let result = "" ;
+
+            if(percentage > 100 || percentage < 0){
+                result = "Invalid percantage"
+            } else if (percentage >= 80) {
+                result = "A+ grade";
+            } 
+            else if (percentage >= 70) {
+                result = "A grade";
+            } 
+             else if (percentage >= 60) {
+                result = "B grade";
+            } 
+             else if (percentage >= 50) {
+                result = "C+ grade";
+            } 
+             else if (percentage >= 40) {
+                result = "D grade";
+            } 
+             else if (percentage >= 33) {
+                result = "E grade";
+            } 
+            else{
+                result = "Fail";
+            }
+
+            document.getElementById("result").innerText = result;
+
+}
+        
+    </script>
+</body>
+</html>
